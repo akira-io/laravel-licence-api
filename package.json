@@ -1,0 +1,15 @@
+{
+  "name": "laravel-licence-api",
+  "version": "0.0.0",
+  "description": "RESTful API package for laravel-license-core",
+  "private": true,
+  "scripts": {
+    "lint": "composer run test:lint",
+    "release": "release-it",
+    "release:dry": "release-it --dry-run --verbose"
+  },
+  "devDependencies": {
+    "@release-it/conventional-changelog": "^10.0.2",
+    "release-it": "^19.0.6"
+  }
+}

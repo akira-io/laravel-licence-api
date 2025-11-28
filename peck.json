@@ -1,0 +1,5 @@
+{
+    "paths": ["src", "tests"],
+    "excluded_paths": ["vendor"],
+    "enabled": true
+}

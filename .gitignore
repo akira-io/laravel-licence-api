@@ -1,0 +1,32 @@
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build
+/build
+/.phpunit.cache
+
+# Dependencies
+/vendor
+composer.lock
+
+# Node
+/node_modules
+package-lock.json
+
+# Testing
+.phpunit.cache/
+.pest/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db

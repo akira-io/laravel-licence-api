@@ -1,0 +1,16 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: max
+    paths:
+        - src
+    excludePaths:
+        - src/LaravelLicenseApiServiceProvider.php
+    tmpDir: build/phpstan
+    checkOctaneCompatibility: false
+    checkModelProperties: false
+    checkDynamicPropertiesAgainstUnionTypes: false
+    checkUninitializedProperties: true
+    ignoreErrors:
+        - '#Access to undefined constant#'
